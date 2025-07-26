@@ -83,7 +83,7 @@ const NFCScanner = () => {
             </div>
             <div>
               <h1 className="text-3xl font-bold text-white mb-1">
-                GPS Attendance System
+                NFC Scanner
               </h1>
               <p className="text-white/90 text-lg">
                 NFC Card Reader & Writer - Sector 1 Manager
